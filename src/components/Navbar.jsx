@@ -12,10 +12,10 @@ export function Navbar({ theme, onToggleTheme }) {
         <span>
           <ShoppingBag size={18} aria-hidden="true" />
         </span>
-        Mini Tienda
+        Mini Tienda 
       </NavLink>
 
-      <nav className="nav-links" aria-label="Navegacion principal">
+      <nav className="nav-links" aria-label="Navegacion principal"> /* Agregado aria-label para mejorar accesibilidad */
         <NavLink to="/">Inicio</NavLink>
         <NavLink to="/products">Productos</NavLink>
       </nav>
